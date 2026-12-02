@@ -1,17 +1,9 @@
-[![make.fun · u-adzinsyariif-late-line-big-laugh-5cda898d](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Nghyuu/u-adzinsyariif-late-line-big-laugh-5cda898d-entry/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Nghyuu/u-adzinsyariif-late-line-big-laugh-5cda898d-entry/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+# u-adzinsyariif-late-line-big-laugh-5cda898d-entry
 
-# Late Line, Big Laugh — Entry 1
+[![make.fun · u-adzinsyariif-late-line-big-laugh-5cda898d](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Nghyuu/u-adzinsyariif-late-line-big-laugh-5cda898d-entry/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Nghyuu/u-adzinsyariif-late-line-big-laugh-5cda898d-entry/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
 
-A single short line: the funniest excuse for being late to work. This entry
-blames a traffic light stuck on red — and a refusal to start the day by
-breaking the law.
+Late Line, Big Laugh — Entry 2: "The lift stopped between floors and held a staff meeting without me — I only got out once it reached a decision."
 
-## Run it
-
-```sh
-MAKEFUN_OUTPUT_DIR=/path/to/output node main.ts
-```
-
-The program writes one line of text to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+A one-line excuse for being late to work. The program writes exactly that line (112 characters, no trailing newline) to `$MAKEFUN_OUTPUT_DIR/entry.txt`.

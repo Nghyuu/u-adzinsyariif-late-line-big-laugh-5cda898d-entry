@@ -1,25 +1,25 @@
-import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
+import { join } from "node:path";
 
-// Resolve this file's own location; the program never relies on the
-// working directory it happens to be launched from.
-const here = dirname(fileURLToPath(import.meta.url));
-void here;
-
-const line: string =
-  "The traffic light outside my flat got stuck on red, and I wasn't about to start the day by breaking the law.";
+const LATE_LINE =
+  "The lift stopped between floors and held a staff meeting without me \u2014 I only got out once it reached a decision.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (!outDir) {
   throw new Error("MAKEFUN_OUTPUT_DIR is not set");
 }
 
+if (LATE_LINE.length < 1 || LATE_LINE.length > 140) {
+  throw new Error(`Late line must be 1-140 characters, got ${LATE_LINE.length}`);
+}
+
 mkdirSync(outDir, { recursive: true });
-const outFile = join(outDir, "entry.txt");
-writeFileSync(outFile, line, "utf8");
+
+const target = join(outDir, "entry.txt");
+writeFileSync(target, LATE_LINE, "utf8");
+
 try {
-  chmodSync(outFile, 0o644);
+  chmodSync(target, 0o644);
 } catch {
-  // The file is already written; a chmod failure must not lose the entry.
+  // File permissions are best-effort; the written content is what matters.
 }
