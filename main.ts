@@ -1,25 +1,26 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
-import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+import path from "node:path";
 
-const LATE_LINE =
-  "The lift stopped between floors and held a staff meeting without me \u2014 I only got out once it reached a decision.";
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (!outDir) {
   throw new Error("MAKEFUN_OUTPUT_DIR is not set");
 }
 
-if (LATE_LINE.length < 1 || LATE_LINE.length > 140) {
-  throw new Error(`Late line must be 1-140 characters, got ${LATE_LINE.length}`);
-}
+const line = "My phone updated overnight and forgot my alarm \u2014 I spent the morning reminding it who I work for before I could leave.";
 
 mkdirSync(outDir, { recursive: true });
 
-const target = join(outDir, "entry.txt");
-writeFileSync(target, LATE_LINE, "utf8");
+const outPath = path.join(outDir, "entry.txt");
+writeFileSync(outPath, line, "utf8");
 
 try {
-  chmodSync(target, 0o644);
+  chmodSync(outPath, 0o644);
 } catch {
-  // File permissions are best-effort; the written content is what matters.
+  // Best effort: file permissions must not fail the run.
 }
+
+void __dirname;
